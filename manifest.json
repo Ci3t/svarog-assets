@@ -19,18 +19,18 @@
   },
   "wuwa": {
     "character": {
-      "name": "Suoming",
+      "name": "Lily",
       "match": [
-        "suoming"
+        "lily"
       ],
-      "image": "wuwa\\Suoming_Splash.webp"
+      "image": "wuwa\\Lily_Splash.webp"
     },
     "weapon": {
-      "name": "Unspoken_Rue",
+      "name": "Lullaby",
       "match": [
-        "unspoken_rue"
+        "lullaby"
       ],
-      "image": "wuwa\\Weapon_Unspoken_Rue.webp"
+      "image": "wuwa\\Weapon_Lullaby.webp"
     }
   }
 }
