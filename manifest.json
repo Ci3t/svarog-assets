@@ -1,11 +1,11 @@
 {
   "genshin": {
     "character": {
-      "name": "Zibai",
+      "name": "varesa",
       "match": [
-        "zibai"
+        "varesa"
       ],
-      "image": "genshin\\Zibai_Splash.webp"
+      "image": "genshin\\Varesa_Wish.webp"
     },
     "weapon": {
       "name": "Zibai_weapon",
