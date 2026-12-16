@@ -1,20 +1,20 @@
 {
   "genshin": {
     "character": {
-      "name": "varesa",
+      "name": "Anastasya",
       "match": [
-        "varesa"
+        "anastasya"
       ],
-      "image": "genshin\\Varesa_Wish.webp"
+      "image": "genshin\\Anastasya_Wish.webp"
     },
     "weapon": {
-      "name": "Zibai_weapon",
+      "name": "Silverdawn",
       "match": [
         "weapon",
-        "zibai_weapon",
+        "silverdawn",
         "weapon banner"
       ],
-      "image": "genshin\\Zibai_weapon_Splash.webp"
+      "image": "genshin\\Anastasya_weapon_Wish.webp"
     }
   },
   "wuwa": {
