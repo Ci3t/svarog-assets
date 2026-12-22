@@ -19,18 +19,18 @@
   },
   "wuwa": {
     "character": {
-      "name": "Lily",
+      "name": "Anna",
       "match": [
-        "lily"
+        "anna"
       ],
-      "image": "wuwa\\Lily_Splash.webp"
+      "image": "wuwa\\Anna_Splash_Art.webp"
     },
     "weapon": {
-      "name": "Lullaby",
+      "name": "nightmare's desire",
       "match": [
-        "lullaby"
+        "nightmare's desire"
       ],
-      "image": "wuwa\\Weapon_Lullaby.webp"
+      "image": "wuwa\\nightmares-desire.webp"
     }
   }
 }
